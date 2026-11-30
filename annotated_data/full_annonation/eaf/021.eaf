@@ -1,0 +1,1751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2026-11-23T16:49:03+03:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            EXTRACTED_FROM="file:///E:/хсе/нуг/Видео РеМиК/021.mp4"
+            MEDIA_URL="file:///E:/хсе/нуг/Аудио РеМиК/021.WAV"
+            MIME_TYPE="audio/x-wav" RELATIVE_MEDIA_URL="../Аудио РеМиК/021.WAV"/>
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///E:/хсе/нуг/Видео РеМиК/021.mp4"
+            MIME_TYPE="video/mp4"
+            RELATIVE_MEDIA_URL="../Видео РеМиК/021.mp4" TIME_ORIGIN="12150"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:1b72fab0-2c64-4def-8231-458142b6174a</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">599</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="0"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="690"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="690"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="6090"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="6090"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="13300"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="14760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="19260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="19260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="22160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="22180"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="26030"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="26030"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="28120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="28120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="38400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="38400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="43780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="43780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="47280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="47280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="54160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="54160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="69240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="69260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="78320"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="78320"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="78417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="80333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="90500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="92583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="93160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="93160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="95400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="95400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="99833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="100730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="100730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="100750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="119600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="119600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="136440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="136440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="189230"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="189230"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="191930"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="191930"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="192167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="193167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="197583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="199083"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="200750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="201750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="203230"/>
+        <TIME_SLOT TIME_SLOT_ID="ts55" TIME_VALUE="203230"/>
+        <TIME_SLOT TIME_SLOT_ID="ts56" TIME_VALUE="209190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts57" TIME_VALUE="209190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts58" TIME_VALUE="218000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts59" TIME_VALUE="218667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts60" TIME_VALUE="232667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts61" TIME_VALUE="233250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts62" TIME_VALUE="235000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts63" TIME_VALUE="235667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts64" TIME_VALUE="245240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts65" TIME_VALUE="245240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts66" TIME_VALUE="249070"/>
+        <TIME_SLOT TIME_SLOT_ID="ts67" TIME_VALUE="249070"/>
+        <TIME_SLOT TIME_SLOT_ID="ts68" TIME_VALUE="250667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts69" TIME_VALUE="252167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts70" TIME_VALUE="257370"/>
+        <TIME_SLOT TIME_SLOT_ID="ts71" TIME_VALUE="257370"/>
+        <TIME_SLOT TIME_SLOT_ID="ts72" TIME_VALUE="260890"/>
+        <TIME_SLOT TIME_SLOT_ID="ts73" TIME_VALUE="260890"/>
+        <TIME_SLOT TIME_SLOT_ID="ts74" TIME_VALUE="267720"/>
+        <TIME_SLOT TIME_SLOT_ID="ts75" TIME_VALUE="267720"/>
+        <TIME_SLOT TIME_SLOT_ID="ts76" TIME_VALUE="270917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts77" TIME_VALUE="271010"/>
+        <TIME_SLOT TIME_SLOT_ID="ts78" TIME_VALUE="271010"/>
+        <TIME_SLOT TIME_SLOT_ID="ts79" TIME_VALUE="272000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts80" TIME_VALUE="273917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts81" TIME_VALUE="274583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts82" TIME_VALUE="276440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts83" TIME_VALUE="276440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts84" TIME_VALUE="280920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts85" TIME_VALUE="280920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts86" TIME_VALUE="281833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts87" TIME_VALUE="288670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts88" TIME_VALUE="288670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts89" TIME_VALUE="288833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts90" TIME_VALUE="294570"/>
+        <TIME_SLOT TIME_SLOT_ID="ts91" TIME_VALUE="294570"/>
+        <TIME_SLOT TIME_SLOT_ID="ts92" TIME_VALUE="296750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts93" TIME_VALUE="297917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts94" TIME_VALUE="300000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts95" TIME_VALUE="303667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts96" TIME_VALUE="304040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts97" TIME_VALUE="304040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts98" TIME_VALUE="308090"/>
+        <TIME_SLOT TIME_SLOT_ID="ts99" TIME_VALUE="308090"/>
+        <TIME_SLOT TIME_SLOT_ID="ts100" TIME_VALUE="323590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts101" TIME_VALUE="323590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts102" TIME_VALUE="328350"/>
+        <TIME_SLOT TIME_SLOT_ID="ts103" TIME_VALUE="328350"/>
+        <TIME_SLOT TIME_SLOT_ID="ts104" TIME_VALUE="328730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts105" TIME_VALUE="328730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts106" TIME_VALUE="329460"/>
+        <TIME_SLOT TIME_SLOT_ID="ts107" TIME_VALUE="329460"/>
+        <TIME_SLOT TIME_SLOT_ID="ts108" TIME_VALUE="332140"/>
+        <TIME_SLOT TIME_SLOT_ID="ts109" TIME_VALUE="332140"/>
+        <TIME_SLOT TIME_SLOT_ID="ts110" TIME_VALUE="336760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts111" TIME_VALUE="336760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts112" TIME_VALUE="340560"/>
+        <TIME_SLOT TIME_SLOT_ID="ts113" TIME_VALUE="340560"/>
+        <TIME_SLOT TIME_SLOT_ID="ts114" TIME_VALUE="403420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts115" TIME_VALUE="403430"/>
+        <TIME_SLOT TIME_SLOT_ID="ts116" TIME_VALUE="410410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts117" TIME_VALUE="410410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts118" TIME_VALUE="413667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts119" TIME_VALUE="414250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts120" TIME_VALUE="424500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts121" TIME_VALUE="425250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts122" TIME_VALUE="434970"/>
+        <TIME_SLOT TIME_SLOT_ID="ts123" TIME_VALUE="434970"/>
+        <TIME_SLOT TIME_SLOT_ID="ts124" TIME_VALUE="437080"/>
+        <TIME_SLOT TIME_SLOT_ID="ts125" TIME_VALUE="437080"/>
+        <TIME_SLOT TIME_SLOT_ID="ts126" TIME_VALUE="447250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts127" TIME_VALUE="447750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts128" TIME_VALUE="459420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts129" TIME_VALUE="459420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts130" TIME_VALUE="461310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts131" TIME_VALUE="461310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts132" TIME_VALUE="464833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts133" TIME_VALUE="466083"/>
+        <TIME_SLOT TIME_SLOT_ID="ts134" TIME_VALUE="476167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts135" TIME_VALUE="477417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts136" TIME_VALUE="477420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts137" TIME_VALUE="477420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts138" TIME_VALUE="481470"/>
+        <TIME_SLOT TIME_SLOT_ID="ts139" TIME_VALUE="481470"/>
+        <TIME_SLOT TIME_SLOT_ID="ts140" TIME_VALUE="484833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts141" TIME_VALUE="498750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts142" TIME_VALUE="508083"/>
+        <TIME_SLOT TIME_SLOT_ID="ts143" TIME_VALUE="512167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts144" TIME_VALUE="512260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts145" TIME_VALUE="512260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts146" TIME_VALUE="514940"/>
+        <TIME_SLOT TIME_SLOT_ID="ts147" TIME_VALUE="514940"/>
+        <TIME_SLOT TIME_SLOT_ID="ts148" TIME_VALUE="521980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts149" TIME_VALUE="521980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts150" TIME_VALUE="527020"/>
+        <TIME_SLOT TIME_SLOT_ID="ts151" TIME_VALUE="527020"/>
+        <TIME_SLOT TIME_SLOT_ID="ts152" TIME_VALUE="536333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts153" TIME_VALUE="537917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts154" TIME_VALUE="549410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts155" TIME_VALUE="549410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts156" TIME_VALUE="555540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts157" TIME_VALUE="555540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts158" TIME_VALUE="558417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts159" TIME_VALUE="560000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts160" TIME_VALUE="573583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts161" TIME_VALUE="575333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts162" TIME_VALUE="575980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts163" TIME_VALUE="575980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts164" TIME_VALUE="580820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts165" TIME_VALUE="580820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts166" TIME_VALUE="589250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts167" TIME_VALUE="589917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts168" TIME_VALUE="600730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts169" TIME_VALUE="600730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts170" TIME_VALUE="609160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts171" TIME_VALUE="609160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts172" TIME_VALUE="613667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts173" TIME_VALUE="614417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts174" TIME_VALUE="614550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts175" TIME_VALUE="614550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts176" TIME_VALUE="625370"/>
+        <TIME_SLOT TIME_SLOT_ID="ts177" TIME_VALUE="625370"/>
+        <TIME_SLOT TIME_SLOT_ID="ts178" TIME_VALUE="626583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts179" TIME_VALUE="644000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts180" TIME_VALUE="651583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts181" TIME_VALUE="652417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts182" TIME_VALUE="657670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts183" TIME_VALUE="657670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts184" TIME_VALUE="664930"/>
+        <TIME_SLOT TIME_SLOT_ID="ts185" TIME_VALUE="664930"/>
+        <TIME_SLOT TIME_SLOT_ID="ts186" TIME_VALUE="690610"/>
+        <TIME_SLOT TIME_SLOT_ID="ts187" TIME_VALUE="690610"/>
+        <TIME_SLOT TIME_SLOT_ID="ts188" TIME_VALUE="724120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts189" TIME_VALUE="724130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts190" TIME_VALUE="729220"/>
+        <TIME_SLOT TIME_SLOT_ID="ts191" TIME_VALUE="729220"/>
+        <TIME_SLOT TIME_SLOT_ID="ts192" TIME_VALUE="729333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts193" TIME_VALUE="749900"/>
+        <TIME_SLOT TIME_SLOT_ID="ts194" TIME_VALUE="749900"/>
+        <TIME_SLOT TIME_SLOT_ID="ts195" TIME_VALUE="754580"/>
+        <TIME_SLOT TIME_SLOT_ID="ts196" TIME_VALUE="754580"/>
+        <TIME_SLOT TIME_SLOT_ID="ts197" TIME_VALUE="767180"/>
+        <TIME_SLOT TIME_SLOT_ID="ts198" TIME_VALUE="767180"/>
+        <TIME_SLOT TIME_SLOT_ID="ts199" TIME_VALUE="771440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts200" TIME_VALUE="771440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts201" TIME_VALUE="796750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts202" TIME_VALUE="799833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts203" TIME_VALUE="816917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts204" TIME_VALUE="820750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts205" TIME_VALUE="821417"/>
+        <TIME_SLOT TIME_SLOT_ID="ts206" TIME_VALUE="827250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts207" TIME_VALUE="830000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts208" TIME_VALUE="831240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts209" TIME_VALUE="831240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts210" TIME_VALUE="837583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts211" TIME_VALUE="837670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts212" TIME_VALUE="837670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts213" TIME_VALUE="859790"/>
+        <TIME_SLOT TIME_SLOT_ID="ts214" TIME_VALUE="859790"/>
+        <TIME_SLOT TIME_SLOT_ID="ts215" TIME_VALUE="864820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts216" TIME_VALUE="864820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts217" TIME_VALUE="887583"/>
+        <TIME_SLOT TIME_SLOT_ID="ts218" TIME_VALUE="890667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts219" TIME_VALUE="892167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts220" TIME_VALUE="893790"/>
+        <TIME_SLOT TIME_SLOT_ID="ts221" TIME_VALUE="893790"/>
+        <TIME_SLOT TIME_SLOT_ID="ts222" TIME_VALUE="897917"/>
+        <TIME_SLOT TIME_SLOT_ID="ts223" TIME_VALUE="898410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts224" TIME_VALUE="898410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts225" TIME_VALUE="915250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts226" TIME_VALUE="916600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts227" TIME_VALUE="916600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts228" TIME_VALUE="922000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts229" TIME_VALUE="924167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts230" TIME_VALUE="924750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts231" TIME_VALUE="924920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts232" TIME_VALUE="924920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts233" TIME_VALUE="938630"/>
+        <TIME_SLOT TIME_SLOT_ID="ts234" TIME_VALUE="938630"/>
+        <TIME_SLOT TIME_SLOT_ID="ts235" TIME_VALUE="951830"/>
+        <TIME_SLOT TIME_SLOT_ID="ts236" TIME_VALUE="951830"/>
+        <TIME_SLOT TIME_SLOT_ID="ts237" TIME_VALUE="965160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts238" TIME_VALUE="965160"/>
+        <TIME_SLOT TIME_SLOT_ID="ts239" TIME_VALUE="965250"/>
+        <TIME_SLOT TIME_SLOT_ID="ts240" TIME_VALUE="977020"/>
+        <TIME_SLOT TIME_SLOT_ID="ts241" TIME_VALUE="977020"/>
+        <TIME_SLOT TIME_SLOT_ID="ts242" TIME_VALUE="985500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts243" TIME_VALUE="996833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts244" TIME_VALUE="998760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts245" TIME_VALUE="998760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts246" TIME_VALUE="1002850"/>
+        <TIME_SLOT TIME_SLOT_ID="ts247" TIME_VALUE="1002850"/>
+        <TIME_SLOT TIME_SLOT_ID="ts248" TIME_VALUE="1003000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts249" TIME_VALUE="1023833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts250" TIME_VALUE="1024060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts251" TIME_VALUE="1024060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts252" TIME_VALUE="1027330"/>
+        <TIME_SLOT TIME_SLOT_ID="ts253" TIME_VALUE="1027330"/>
+        <TIME_SLOT TIME_SLOT_ID="ts254" TIME_VALUE="1027333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts255" TIME_VALUE="1031000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts256" TIME_VALUE="1031667"/>
+        <TIME_SLOT TIME_SLOT_ID="ts257" TIME_VALUE="1032833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts258" TIME_VALUE="1040980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts259" TIME_VALUE="1040980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts260" TIME_VALUE="1043240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts261" TIME_VALUE="1043240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts262" TIME_VALUE="1043570"/>
+        <TIME_SLOT TIME_SLOT_ID="ts263" TIME_VALUE="1043570"/>
+        <TIME_SLOT TIME_SLOT_ID="ts264" TIME_VALUE="1057283"/>
+    </TIME_ORDER>
+    <TIER LINGUISTIC_TYPE_REF="Extra" TIER_ID="Extra">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a514"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts3">
+                <ANNOTATION_VALUE>ЭКСТРА</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts8" TIME_SLOT_REF2="ts11">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts22" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts42" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a106"
+                TIME_SLOT_REF1="ts112" TIME_SLOT_REF2="ts114">
+                <ANNOTATION_VALUE>{ЭКСТРА}</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a204"
+                TIME_SLOT_REF1="ts186" TIME_SLOT_REF2="ts188">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a308"
+                TIME_SLOT_REF1="ts262" TIME_SLOT_REF2="ts264">
+                <ANNOTATION_VALUE>{ЭКСТРА}</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="Interviewer" TIER_ID="Interviewer">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts26">
+                <ANNOTATION_VALUE>вот вы упомянули что слушаете тяжелый металл какие именно группы может быть вы любите слушать</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a24"
+                TIME_SLOT_REF1="ts32" TIME_SLOT_REF2="ts34">
+                <ANNOTATION_VALUE>угу а почему вам нравится этот жанр</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a25"
+                TIME_SLOT_REF1="ts37" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>ага вот вы упомянули что вопрос не был прочитан но сказали что вы слушаете разнообразную музыку но при этом только упомянули один жанр можете немножко</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a98"
+                TIME_SLOT_REF1="ts100" TIME_SLOT_REF2="ts102">
+                <ANNOTATION_VALUE>угу получается с тех пор получается студент все-таки учился вместе с вами </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a99"
+                TIME_SLOT_REF1="ts104" TIME_SLOT_REF2="ts106">
+                <ANNOTATION_VALUE>но просто преподаватель</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a107"
+                TIME_SLOT_REF1="ts108" TIME_SLOT_REF2="ts110">
+                <ANNOTATION_VALUE>а именно поэтому он его не узнал то есть он выглядел также просто </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a142"
+                TIME_SLOT_REF1="ts168" TIME_SLOT_REF2="ts170">
+                <ANNOTATION_VALUE>спасибо вы сказали что он приезжал из Турции сюда по бизнесу получается он уже уехал</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a143"
+                TIME_SLOT_REF1="ts174" TIME_SLOT_REF2="ts176">
+                <ANNOTATION_VALUE>хорошо также вы упомянули что он очень общительный а в чем именно проявляется его общительность может быть какие-то конкретные примеры </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a205"
+                TIME_SLOT_REF1="ts182" TIME_SLOT_REF2="ts184">
+                <ANNOTATION_VALUE>хорошо и вы упомянули что обсуждаете бизнес а что вы подразумеваете под этим</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a276"
+                TIME_SLOT_REF1="ts237" TIME_SLOT_REF2="ts240">
+                <ANNOTATION_VALUE>угу спасибо вы упомянули что какие-то видео помогают в мелких ситуациях что подразумевается под такими мелкими ситуациями</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a277"
+                TIME_SLOT_REF1="ts244" TIME_SLOT_REF2="ts246">
+                <ANNOTATION_VALUE>поняла а что за каналы вы смотрите про путешествия</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a309"
+                TIME_SLOT_REF1="ts250" TIME_SLOT_REF2="ts252">
+                <ANNOTATION_VALUE>а что вас привлекает в таком контенте</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a310"
+                TIME_SLOT_REF1="ts258" TIME_SLOT_REF2="ts260">
+                <ANNOTATION_VALUE>то есть хотели бы посетить тоже сходить в горы</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="Questions" TIER_ID="Questions">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts2" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>какие музыкальные жанры вы пр преп предпочитаете больше всего</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts10" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>в каких ситуациях вы чаще всего слушаете музыку </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts14" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>аа какие ваши музыкальные предпочтения изменились с возрастом</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts18" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>есть ли у вас любимые песни которые вы слушаете годами </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a26"
+                TIME_SLOT_REF1="ts45" TIME_SLOT_REF2="ts46">
+                <ANNOTATION_VALUE>ам когда и где это произошло что это был за предмет </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a27"
+                TIME_SLOT_REF1="ts54" TIME_SLOT_REF2="ts56">
+                <ANNOTATION_VALUE>аа что произошло поделитесь пожалуйста самыми яркими деталями этого случая </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a28"
+                TIME_SLOT_REF1="ts64" TIME_SLOT_REF2="ts66">
+                <ANNOTATION_VALUE>мм как окружающие отреагировали на происходящее </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a29"
+                TIME_SLOT_REF1="ts70" TIME_SLOT_REF2="ts72">
+                <ANNOTATION_VALUE>были ли подобные случаи раньше или это был единственный случай</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a30"
+                TIME_SLOT_REF1="ts74" TIME_SLOT_REF2="ts77">
+                <ANNOTATION_VALUE>как отреагировали окружающие</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a31"
+                TIME_SLOT_REF1="ts82" TIME_SLOT_REF2="ts84">
+                <ANNOTATION_VALUE>как вы рассказали об этом случае своим друзьям или семье</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a32"
+                TIME_SLOT_REF1="ts87" TIME_SLOT_REF2="ts90">
+                <ANNOTATION_VALUE>изменило ли изменило ли это происшествие ваше отношение к учебе или конкретному предмету </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a33"
+                TIME_SLOT_REF1="ts96" TIME_SLOT_REF2="ts98">
+                <ANNOTATION_VALUE>как вы думаете почему именно эта ситуация запомнилась вам больше всего </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a112"
+                TIME_SLOT_REF1="ts115" TIME_SLOT_REF2="ts116">
+                <ANNOTATION_VALUE>эм при каки а где и при каких обстоятельствах вы познакомились</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a125"
+                TIME_SLOT_REF1="ts122" TIME_SLOT_REF2="ts124">
+                <ANNOTATION_VALUE>расскажите немного об этом человеке</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a126"
+                TIME_SLOT_REF1="ts128" TIME_SLOT_REF2="ts130">
+                <ANNOTATION_VALUE>есть ли у вас общие интересы </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a144"
+                TIME_SLOT_REF1="ts136" TIME_SLOT_REF2="ts138">
+                <ANNOTATION_VALUE>какие черты характера нового знакомого вам особенно нравятся</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a145"
+                TIME_SLOT_REF1="ts144" TIME_SLOT_REF2="ts146">
+                <ANNOTATION_VALUE>к не какой у него стиль в одежде </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a146"
+                TIME_SLOT_REF1="ts148" TIME_SLOT_REF2="ts150">
+                <ANNOTATION_VALUE>какие темы вам особенно интересно обсуждать вместе</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a147"
+                TIME_SLOT_REF1="ts154" TIME_SLOT_REF2="ts156">
+                <ANNOTATION_VALUE>хотели бы вы ээ чтобы этот друг стал частью вашей старой компании</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a148"
+                TIME_SLOT_REF1="ts162" TIME_SLOT_REF2="ts164">
+                <ANNOTATION_VALUE>что вы еще хотите узнать о нем о ней</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a218"
+                TIME_SLOT_REF1="ts189" TIME_SLOT_REF2="ts190">
+                <ANNOTATION_VALUE>видео на какие темы вы чаще всего смотрите в соцсетях</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a219"
+                TIME_SLOT_REF1="ts193" TIME_SLOT_REF2="ts195">
+                <ANNOTATION_VALUE>есть ли у вас любимые авторы каналы на которые вы подписаны </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a220"
+                TIME_SLOT_REF1="ts197" TIME_SLOT_REF2="ts199">
+                <ANNOTATION_VALUE>какой самый необычный канал ээ блогер вам попадался</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a237"
+                TIME_SLOT_REF1="ts208" TIME_SLOT_REF2="ts211">
+                <ANNOTATION_VALUE>какие форматы видео вам нравятся больше всего короткие ролики или длинные видео</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a254"
+                TIME_SLOT_REF1="ts213" TIME_SLOT_REF2="ts215">
+                <ANNOTATION_VALUE>какие видео вы включаете фоном какие требуют полного внимания</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a255"
+                TIME_SLOT_REF1="ts220" TIME_SLOT_REF2="ts223">
+                <ANNOTATION_VALUE>как часто вы сами делитесь просмотренными видемо видео с друзьями</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a256"
+                TIME_SLOT_REF1="ts226" TIME_SLOT_REF2="ts231">
+                <ANNOTATION_VALUE>были ли случаи когда видео из рекомендаций реально помогло в жизни</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a278"
+                TIME_SLOT_REF1="ts233" TIME_SLOT_REF2="ts235">
+                <ANNOTATION_VALUE>какие популярные видео вы точно не будете смотреть</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="EDU" TIER_ID="EDU">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a515"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>{ЗП}. //
+классика, ••07 /
+тяжелый металл. %31 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a516"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts9">
+                <ANNOTATION_VALUE>Гойджиро. ••15 //
+есть. //
+ну вот, ••05 /
+да. %09 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a517"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts15">
+                <ANNOTATION_VALUE>{ЗП}. //
+в дороге. %11 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a518"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts19">
+                <ANNOTATION_VALUE>я стал слушать более разнообразную музыку. %36 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a519"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts23">
+                <ANNOTATION_VALUE>нет. ••05 //
+у м-меня часто меняются предпочтения. %42 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a557"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts33">
+                <ANNOTATION_VALUE>{ЗП}. //
+&lt;mmo&gt;
+что-то менее современное, /
+по типу-у мм03 Рамштайн, /
+Гойджиро, аа08 /
+Слипнот. ••27 //
+&lt;gsa&gt;
+да. %01 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a521"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>мне нравится ••02 звук ••02 гитары. ••08 //
+вот. ••05 //
+реально. //
+конкретно. %07 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a522"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts43">
+                <ANNOTATION_VALUE>ну-у мм18, /
+я просто не любитель ••02 делить на жанры, ••02 /
+и-и допустим, ••10 /
+две группы, ••01 /
+хоть в одном жанре если выступают, ••05 /
+то все равно их музыка ••01 мне кажется кардинально отличается, /
+и вот для меня вот ••02 важно, ээ07 /
+не какой-то жанр, /
+а именно группа. %07 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a523"
+                TIME_SLOT_REF1="ts47" TIME_SLOT_REF2="ts55">
+                <ANNOTATION_VALUE>{ЗП}. //
+&lt;mmo&gt;
+это был экзамен-н ээ04 финальный, /
+по-о математическому анализу-у в-в || ••04 /
+ну ••02 большой аудитории, ••08 /
+&lt;gsh&gt;
+вот. %30 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a524"
+                TIME_SLOT_REF1="ts57" TIME_SLOT_REF2="ts65">
+                <ANNOTATION_VALUE>{ЗП}. //
+что произошло?, ээ04 /
+как-то-о мм11 преподаватель, ••01 /
+ходя-я по аудитории, /
+ну смотрел на студентов, аа08 /
+на их работы, /
+и как-то р= ээ03 как-то раз смотря на одного студента, /
+&lt;mmo&gt;
+он ээ13 видимо не узнал его?, /
+и-и решил то что-о, ••02 /
+он вообще не как бы || /
+не с= ээ18 не из этого вуза, /
+не из этой группы, ••04 /
+и он усомнился-я, ••02 /
+что он || ••04 /
+че он здесь вообще делает. ••05 //
+&lt;mmo&gt;
+он-н заставил его-о, ээ12 /
+&lt;mmo&gt;
+там предъявить либо студенчески-ий, || /
+и в итоге тот побежал, ••04 /
+в ээ06 раздевалку, /
+за мм04 пропуском. ••06 //
+вот. %20 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a525"
+                TIME_SLOT_REF1="ts67" TIME_SLOT_REF2="ts71">
+                <ANNOTATION_VALUE>{ЗП}. //
+по-о аудитории смешки ••04 пронеслись. //
+&lt;mmo&gt;
+вот. ••06 //
+достаточно забавно было. %33 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a526"
+                TIME_SLOT_REF1="ts73" TIME_SLOT_REF2="ts75">
+                <ANNOTATION_VALUE>ну на моем опыте, /
+это был единственный случай. ••07 //
+вот такого больше не видел. %28 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a527"
+                TIME_SLOT_REF1="ts78" TIME_SLOT_REF2="ts83">
+                <ANNOTATION_VALUE>смеялись. мм10 //
+&lt;mmo&gt;
+это ••01 забавно было. %26 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a528"
+                TIME_SLOT_REF1="ts85" TIME_SLOT_REF2="ts88">
+                <ANNOTATION_VALUE>как смешную историю. ••02 //
+&lt;mmo&gt;
+что вот, ••02 /
+&lt;&lt;mmo&gt;&gt;
+я сидел на экзамене, /
+&lt;&lt;mmo&gt;&gt;
+и тут, ••05 /
+&lt;&lt;mmo&gt;&gt;
+такое происходит. %28 //
+&lt;&lt;mmo&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a529"
+                TIME_SLOT_REF1="ts91" TIME_SLOT_REF2="ts97">
+                <ANNOTATION_VALUE>{ЗП}. //
+нет наверно. ээ29 //
+&lt;mmo&gt;
+не= нет. ••24 //
+&lt;mmo&gt;
+что тут еще говорить-то? %08 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a530"
+                TIME_SLOT_REF1="ts99" TIME_SLOT_REF2="ts101">
+                <ANNOTATION_VALUE>об= обычно экзамены проводят= ‖ проходят достаточно-о ••02 скучно, /
+все сидят слу= ‖ ээ04 смотрят в работы, /
+и-и ••04 как бы в своем мире существуют. ••01 //
+а тут, ••08 /
+тут такая ••02 неэкстраординарная ситуация. ••05 //
+она забавная. %33 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a531"
+                TIME_SLOT_REF1="ts103" TIME_SLOT_REF2="ts105">
+                <ANNOTATION_VALUE>да. %01 //</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a532"
+                TIME_SLOT_REF1="ts107" TIME_SLOT_REF2="ts109">
+                <ANNOTATION_VALUE>не поверил. //
+он там, /
+ни одной лекции не посетил. %04 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a533"
+                TIME_SLOT_REF1="ts111" TIME_SLOT_REF2="ts113">
+                <ANNOTATION_VALUE>ну он его да, /
+не видел ни на ле-екциях, /
+семинаристка не видела его на лекции. %04 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a534"
+                TIME_SLOT_REF1="ts117" TIME_SLOT_REF2="ts123">
+                <ANNOTATION_VALUE>{ЗП}. //
+мы познакомились, ээ03 /
+на улице. ••02 //
+у него аа30 возник ••01 достаточно необычно= ээ06 необычный ээ04 вопрос. ••14 //
+{ВЫДОХ}. //
+&lt;gsa&gt;
+ему нужно было на ээ03 || /
+дойти до-о || ••05 (/
+господи! аа13 /)
+&lt;mmo&gt;
+найти место где-е || /
+ну най= ну || мм08 /
+не смог разобраться в картах, ••03 /
+грубо говоря. %41 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a535"
+                TIME_SLOT_REF1="ts125" TIME_SLOT_REF2="ts129">
+                <ANNOTATION_VALUE>{ЗП}. //
+сколько?, аа05  /
+примерно сто семьдесят рост, /
+как у меня. //
+то есть не выше не ниже. аа23 //
+иностранец. ••05 //
+собственно поэтому познакомились так. аа11 //
+&lt;mmo&gt;
+но по-русски говорит хорошо-о, аа29 /
+примерно двадцать четыре ему?, /
+двадцать четыре года. ••05 //
+вот. ••05 //
+всё. %15 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a536"
+                TIME_SLOT_REF1="ts131" TIME_SLOT_REF2="ts137">
+                <ANNOTATION_VALUE>{ЗП}. //
+музыка, //
+он занимался музыкой. аа31 //
+&lt;mmo&gt;
+конкретно ••02 со мной она не отно= не= ••12 не супер соотносится, /
+но ээ03 музыкально ••11 разделяем, ээ02 /
+любовь к музыке. %21 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a537"
+                TIME_SLOT_REF1="ts139" TIME_SLOT_REF2="ts145">
+                <ANNOTATION_VALUE>{ЗП}. //
+он очень ••08 общительный. ••01 //
+&lt;gsa&gt;
+вот я н-никогда не могу ••01 предст= н-никогда себя не мог ••02 представить, /
+&lt;&lt;gsa&gt;&gt;
+настолько общительным, /
+&lt;&lt;gsa&gt;&gt;
+никаких своих ••04 других знакомых настока. ••03 //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+то есть ••03 наверное поэтому мы так си= ‖ мы так спонтанно познакомились, /
+&lt;&lt;gsa&gt;&gt;
+то есть казалось бы на улице ээ09 нельзя познакомиться, /
+&lt;&lt;gsa&gt;&gt;
+но вот ••01 это аура аа13 дружелюбности, /
+и вот, мм09 /
+способность с кем угодно ••06 начать общение, аа10 /
+&lt;gsa&gt;
+меня это ••02 удивляет в нем. %30 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a538"
+                TIME_SLOT_REF1="ts147" TIME_SLOT_REF2="ts149">
+                <ANNOTATION_VALUE>классика. ээ09 //
+пиджак. аа12 //
+водолазка. аа08 //
+брюки. %20 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a539"
+                TIME_SLOT_REF1="ts151" TIME_SLOT_REF2="ts155">
+                <ANNOTATION_VALUE>{ЗП}. //
+хоть и музыка-а ••02 наш общий ээ10 хобби, /
+но ••07 это не-е самая интересная тема с ним для обсуждения, ••04 /
+наверное бизнес. ээ03 //
+&lt;gsa&gt;
+так как он-н завязан в этой теме, ••03 /
+и-и я учусь на ••02 все-таки таком ••02 менеджменте экономике, ам12 /
+вот ••04 это самая интересная тема для обсуждения. %20 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a540"
+                TIME_SLOT_REF1="ts157" TIME_SLOT_REF2="ts163">
+                <ANNOTATION_VALUE>{ЗП}. //
+&lt;mmo&gt;
+ну как я раньше говорил, ••10 /
+он спокойно бы вписался в любую компанию, /
+мне кажется. аа23 //
+но-о ••07 нет, ээ06 /
+как бы старая компания, /
+это старая компания. //
+а это, ••02 /
+все-таки ••04 что-то другое. %21 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a541"
+                TIME_SLOT_REF1="ts165" TIME_SLOT_REF2="ts169">
+                <ANNOTATION_VALUE>{ЗП}. //
+побольше ••02 о его-о мм10 родине. мм06 //
+то есть он-н ••02 из Турции, ээ05 /
+изначально. ••14 //
+&lt;mmo&gt;
+как раз по бизнесу ••01 сюда приезжал. аа28 //
+хотелось бы больше узнать о его родной стране. %34 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a542"
+                TIME_SLOT_REF1="ts171" TIME_SLOT_REF2="ts175">
+                <ANNOTATION_VALUE>{ЗП}. //
+там-м мм05 запутанная история. ••03 //
+но ••01 нет, ••01 /
+не уехал. %10 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a543"
+                TIME_SLOT_REF1="ts177" TIME_SLOT_REF2="ts183">
+                <ANNOTATION_VALUE>ну это сложно описать. ••02 //
+&lt;gsa&gt;
+но ••03 грубо говоря вот, ••22 /
+&lt;&lt;gsa&gt;&gt;
+как бы-ы встретились, /
+&lt;&lt;gsa&gt;&gt;
+и вот ••03 с-сразу пошло. ••04 //
+&lt;&lt;gsa&gt;&gt;
+он мм08 в моменте был немножко ••02 н-навеселе конечно, ••02 /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+но || аа12 /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+ну там из-за других ситуаций, /
+но мм32 он начал сразу интересоваться, аа23 /
+о каких-то ••02 моих интересах, ээ07 /
+он не был || ээ17 /
+&lt;mmo&gt;
+не боялся свои ••03 прямо открыто выставлять, ••03 /
+вот ••05 в таком роде общительность. %02 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a544"
+                TIME_SLOT_REF1="ts185" TIME_SLOT_REF2="ts187">
+                <ANNOTATION_VALUE>{ВЗДОХ}, /
+ну он работает в маркетинге. аа26 //
+и как бы мм34 конкретно ээ10 сделки. //
+как про= проходят. ••04 //
+то есть он ••03 встречается ••01 с клиентами, аа12 /
+он ээ06 рекламирует про= проводит сделки, /
+в этом= в этой среде ••09 взаимодействия. %01 //
+ну да. %04 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a545"
+                TIME_SLOT_REF1="ts191" TIME_SLOT_REF2="ts194">
+                <ANNOTATION_VALUE>{ЗП}. //
+&lt;gsa&gt;
+это-о ••02 либо видео на тему ••03 путешествия, ам19 /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+какие-то музыкальные-е ••01 фрагменты, /
+&lt;&lt;gsa&gt;&gt;
+либо концертов, /
+&lt;&lt;gsa&gt;&gt;
+либо выступлений, аа09 /
+&lt;&lt;gsa&gt;&gt;
+или просто какие-то-о мм16 ну н= на эту тематику схожие. аа25 //
+&lt;&lt;gsa&gt;&gt;
+ну на какую-то игровую тематику. %25 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a546"
+                TIME_SLOT_REF1="ts196" TIME_SLOT_REF2="ts198">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+да, ••02 /
+&lt;&lt;gsa&gt;&gt;
+парочка-а любимых существует. ••01 //
+&lt;&lt;gsa&gt;&gt;
+на которых ••01 я слежу-у, аа04 /
+&lt;&lt;gsa&gt;&gt;
+долгое время. мм27 //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+как раз ээ03 с темой ээ02 путешествий и-и музыки. %18 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a547"
+                TIME_SLOT_REF1="ts200" TIME_SLOT_REF2="ts209">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+{ЗП}. //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+необычный! ••125 //
+&lt;&lt;gsa&gt;&gt;
+тяжело сразу вспомнить ••02 из ээ05 большого числа ••04 контента. аа84 //
+&lt;&lt;gsa&gt;&gt;
+наверное это будет-т ээ16 блог, ээ17 /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+такого || мм26 //
+&lt;&lt;gsa&gt;&gt;
+я не помню название-е ээ04 этого хобби, ээ34 /
+горн= горн= горное путешествие, мм16 /
+маунт= маунтэниринг, /
+&lt;mmo&gt;
+как бы там английский, ••08 /
+&lt;gsa&gt;
+я не знаю как по-русски. ээ10 //
+горный поход, /
+вот. ••04 //
+вот такой канал. %21 //
+&lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a548"
+                TIME_SLOT_REF1="ts212" TIME_SLOT_REF2="ts214">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+{ЗП}. //
+&lt;&lt;gsa&gt;&gt;
+мне нравятся короткие ролики, ••02 /
+&lt;&lt;gsa&gt;&gt;
+потому что-о мм20 зачастую ••02 хоть || ээ04 /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+вот и в поездках удобно смотреть, /
+&lt;&lt;gsa&gt;&gt;
+и-и аа16 все-таки-и ••04 сейчас особенно нет видео, /
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+чтобы ээ03 смо= || особенно см= || /
+&lt;&lt;gsa&gt;&gt;
+нет времени, /
+&lt;&lt;gsa&gt;&gt;
+чтобы смотреть многочасовой ••12 вот ко= контент. ••12 //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt; 
+мало времени. %19 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a549"
+                TIME_SLOT_REF1="ts216" TIME_SLOT_REF2="ts221">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+как я уже до этого сказал, ••02 /
+&lt;&lt;gsa&gt;&gt;
+вот, ээ07 /
+&lt;&lt;gsa&gt;&gt;
+многочасовые, ••02 /
+&lt;&lt;gsa&gt;&gt;
+вот, /
+&lt;&lt;gsa&gt;&gt;
+именно их можно включить фоном. аа12 //
+&lt;&lt;gsa&gt;&gt;
+потому что-о мм18 нету нету времени, ••01 /
+&lt;&lt;gsa&gt;&gt;
+вот сфокусированно-о смотреть. ••04 //
+&lt;&lt;gsa&gt;&gt;
+то есть ••03 если какое-то дело ••02 к= параллельно делается, /
+то вот можно взять его фоном, /
+но ам32 по= полное внимание аа04 на мм27 длинный формат не хватает. %25 //
+&lt;gsa&gt; &lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a550"
+                TIME_SLOT_REF1="ts224" TIME_SLOT_REF2="ts227">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+{ЗП}. //
+&lt;mmo&gt; &lt;&lt;gsa&gt;&gt;
+если какое-то-о ••03 что-то новое и интересное, /
+&lt;&lt;gsa&gt;&gt;
+то я мм08 с радостью-ю делюс-сь, ээ08 /
+&lt;&lt;gsa&gt;&gt;
+то есть у меня есть друзья /
+&lt;&lt;gsa&gt;&gt;
+которые также любят, ••05 /
+&lt;&lt;gsa&gt;&gt;
+такого формата-а видео, аа20 /
+&lt;&lt;gsa&gt;&gt;
+часто им ••02 отправляю ••02 ссылки. %24 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a551"
+                TIME_SLOT_REF1="ts232" TIME_SLOT_REF2="ts234">
+                <ANNOTATION_VALUE>&lt;gsa&gt; &lt;mmo&gt;
+частично только если. ээ05 //
+то есть интересы-ы ••03 в сети-и, /
+&lt;&lt;gsa&gt;&gt;
+вот которые я смотрю, ••04 /
+&lt;&lt;gsa&gt;&gt;
+особо не коррелируют ••01 с жизнью. //
+&lt;&lt;gsa&gt;&gt;
+но ээ09 в каких-то мелких ситуациях, /
+&lt;&lt;gsa&gt;&gt;
+да. //
+&lt;&lt;gsa&gt;&gt;
+было. %26 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a552"
+                TIME_SLOT_REF1="ts236" TIME_SLOT_REF2="ts238">
+                <ANNOTATION_VALUE>&lt;gsa&gt;
+наверное какие-то ••05 супер популярные-е клипы. //
+&lt;&lt;gsa&gt;&gt;
+вот классику-у, ••03 /
+&lt;&lt;gsa&gt;&gt;
+какую-то поп классику, /
+&lt;&lt;gsa&gt;&gt;
+я точно ••05 не буду смотреть. //
+&lt;&lt;gsa&gt;&gt;
+{НРЗБ}. %49 //
+&lt;&lt;gsa&gt;&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a553"
+                TIME_SLOT_REF1="ts241" TIME_SLOT_REF2="ts245">
+                <ANNOTATION_VALUE>{ЗП}. //
+ну например, /
+выбор какого-то-о ••02 оборудования. ••03 //
+то есть ээ04 музыкального тоже, /
+или гаджетов просто, /
+вот этими аа08 /
+могут= могут помочь. аа33 //
+&lt;gsa&gt; &lt;mmo&gt;
+{ЦОКАНЬЕ}, /
+&lt;&lt;gsa&gt;&gt;
+какие-то-о в= вбросанные факты о каком-то мм10 од= оде-ежде… /
+&lt;&lt;gsa&gt;&gt;
+климате… /
+&lt;&lt;gsa&gt;&gt;
+что-то такое. ••08 //
+&lt;&lt;gsa&gt;&gt;
+сложно вспомнить конкретно. %04 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a554"
+                TIME_SLOT_REF1="ts247" TIME_SLOT_REF2="ts251">
+                <ANNOTATION_VALUE>{ЗП}. //
+вот как раз, ээ08 /
+&lt;gsa&gt;
+Аутбор= Аутдор Бойс, /
+&lt;&lt;gsa&gt;&gt;
+вот который аа12 в горах. мм18 //
+&lt;&lt;gsa&gt;&gt;
+Креоса-ан, ээ06 /
+&lt;&lt;gsa&gt;&gt;
+который ээ16 диггерством занимается. мм23 //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+не помню название, /
+&lt;&lt;gsa&gt;&gt;
+какой-то ••02 мужичок ••06 с= || /
+&lt;&lt;gsa&gt;&gt;
+в Казахстане в горах путешествует. %05 //
+&lt;&lt;gsa&gt;&gt; &lt;mmo&gt;
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a555"
+                TIME_SLOT_REF1="ts253" TIME_SLOT_REF2="ts259">
+                <ANNOTATION_VALUE>{ЗП}. //
+&lt;gsa&gt;
+как бы-ы, мм09 /
+&lt;mmo&gt;
+в нашей полосе мм12 /
+средней полосе России, /
+таких мест особо не увидишь. ••06 //
+это что-то новое, /
+что-то интересное. //
+и все-таки вот ••08 что-то не городское меня привлекает. %05 //
+</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a556"
+                TIME_SLOT_REF1="ts261" TIME_SLOT_REF2="ts263">
+                <ANNOTATION_VALUE>да. %01 //</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="Extra" TIER_ID="Comments"/>
+    <TIER LINGUISTIC_TYPE_REF="Facial_Gesture" TIER_ID="Facial_Gesture">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a558"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts28" TIME_SLOT_REF2="ts29">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a559"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts30" TIME_SLOT_REF2="ts31">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a560"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts36" TIME_SLOT_REF2="ts39">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a561"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts48" TIME_SLOT_REF2="ts49">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a562"
+                CVE_REF="cveid_5298a91b-0706-4859-889c-edc92473876c"
+                TIME_SLOT_REF1="ts50" TIME_SLOT_REF2="ts51">
+                <ANNOTATION_VALUE>gsh</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a563"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts52" TIME_SLOT_REF2="ts53">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a564"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts58" TIME_SLOT_REF2="ts59">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a565"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts60" TIME_SLOT_REF2="ts61">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a566"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts62" TIME_SLOT_REF2="ts63">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a567"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts68" TIME_SLOT_REF2="ts69">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a568"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts76" TIME_SLOT_REF2="ts79">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a569"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts80" TIME_SLOT_REF2="ts81">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a570"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts86" TIME_SLOT_REF2="ts89">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a571"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts92" TIME_SLOT_REF2="ts93">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a572"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts94" TIME_SLOT_REF2="ts95">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a573"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts118" TIME_SLOT_REF2="ts119">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a574"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts120" TIME_SLOT_REF2="ts121">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a575"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts126" TIME_SLOT_REF2="ts127">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a576"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts132" TIME_SLOT_REF2="ts133">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a577"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts134" TIME_SLOT_REF2="ts135">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a578"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts140" TIME_SLOT_REF2="ts141">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a579"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts142" TIME_SLOT_REF2="ts143">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a580"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts152" TIME_SLOT_REF2="ts153">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a581"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts158" TIME_SLOT_REF2="ts159">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a582"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts160" TIME_SLOT_REF2="ts161">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a583"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts166" TIME_SLOT_REF2="ts167">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a584"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts172" TIME_SLOT_REF2="ts173">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a585"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts178" TIME_SLOT_REF2="ts179">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a586"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts180" TIME_SLOT_REF2="ts181">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a587"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts192" TIME_SLOT_REF2="ts201">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a588"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts202" TIME_SLOT_REF2="ts203">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a589"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts204" TIME_SLOT_REF2="ts205">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a590"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts206" TIME_SLOT_REF2="ts207">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a591"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts210" TIME_SLOT_REF2="ts217">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a592"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts218" TIME_SLOT_REF2="ts219">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a593"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts222" TIME_SLOT_REF2="ts225">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a594"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts228" TIME_SLOT_REF2="ts229">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a595"
+                TIME_SLOT_REF1="ts230" TIME_SLOT_REF2="ts239">
+                <ANNOTATION_VALUE>gsa gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a596"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts242" TIME_SLOT_REF2="ts243">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a597"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts248" TIME_SLOT_REF2="ts249">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a598"
+                CVE_REF="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823"
+                TIME_SLOT_REF1="ts254" TIME_SLOT_REF2="ts255">
+                <ANNOTATION_VALUE>gsa</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a599"
+                CVE_REF="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b"
+                TIME_SLOT_REF1="ts256" TIME_SLOT_REF2="ts257">
+                <ANNOTATION_VALUE>mmo</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Extra" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Interviewer" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Questions" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="HandGestures_Individual"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="HandGestures_Individual" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE
+        CONTROLLED_VOCABULARY_REF="HandGestures_SpeechAligment"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="HandGestures_SpeechAligment" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="StoryStructure_Gestures"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="StoryStructure_Gestures" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONSTRAINTS="Time_Subdivision"
+        CONTROLLED_VOCABULARY_REF="Connection_with_Structure"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Connection_with_Structure" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="Adapters"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="Adapters" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="HeadGestures"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="HeadGestures" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONSTRAINTS="Time_Subdivision"
+        CONTROLLED_VOCABULARY_REF="GestureSpeech_Matching"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="GestureSpeech_Matching" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="EyeGaze"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="EyeGaze" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="Posture"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="Posture" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="OtherKinesicChannels"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="OtherKinesicChannels" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE
+        CONTROLLED_VOCABULARY_REF="Synchronization_with_Addressee"
+        GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Synchronization_with_Addressee" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="EDU" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONSTRAINTS="Time_Subdivision"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="Comments" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE CONTROLLED_VOCABULARY_REF="Facial_Gesture"
+        GRAPHIC_REFERENCES="false" LINGUISTIC_TYPE_ID="Facial_Gesture" TIME_ALIGNABLE="true"/>
+    <LANGUAGE LANG_DEF="http://cdb.iso.org/lg/CDB-00130975-001"
+        LANG_ID="und" LANG_LABEL="undetermined (und)"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+    <CONTROLLED_VOCABULARY CV_ID="GestureSpeech_Matching">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_496287c8-4530-43a0-bda1-70ed141248d1">
+            <CVE_VALUE LANG_REF="und">gsa</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b5330147-4f0e-477d-8af7-574cb5c4acbc">
+            <CVE_VALUE LANG_REF="und">gmn</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_56dbb8ef-c325-4050-9c7c-184835078ad9">
+            <CVE_VALUE LANG_REF="und">gil</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b25df7ad-e7b8-4d98-ac35-84b5edfd9ad1">
+            <CVE_VALUE LANG_REF="und">gsh</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_307d94cb-f99c-426c-be19-7126744836c9">
+            <CVE_VALUE LANG_REF="und">mmo</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="HandGestures_Individual">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_47fc326e-f6ea-481e-a578-26cb7d414e98">
+            <CVE_VALUE DESCRIPTION="жесты трудностей с поиском слова" LANG_REF="und">вращение кисти вперед</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_58048353-3742-4ebb-8108-bfaed5a68d9b">
+            <CVE_VALUE
+                DESCRIPTION="снятие с себя ответственности за достоверность информации (не знаю, точно не смогу сказать)" LANG_REF="und">открытие ладони с пожиманием плечами</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_15819683-83a6-4303-96fc-cfcae5f42cbe">
+            <CVE_VALUE DESCRIPTION="просьба о внимании" LANG_REF="und">открытая ладонь вперед</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_1cf828d4-510f-40b4-9cbc-b9b378c2db70">
+            <CVE_VALUE DESCRIPTION="знак искренности" LANG_REF="und">ладонь к груди</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_6210dc4a-3266-407c-a8f5-b64ea03f2a49">
+            <CVE_VALUE DESCRIPTION="это не важно" LANG_REF="und">смести с поверхности</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b1a9099d-5736-4994-a798-5f731a71ea1f">
+            <CVE_VALUE
+                DESCRIPTION="&quot;Указательный жест - коммуникативное (т.е. предназначенное для передачи информации) движение того или иного органа человеческого тела, обозначающее некоторый вектор, исходной точкой которого является точка местонахождения говорящего (субъекта указания); этот вектор обозначает определенное направление, точку расположения объекта указания и сам объект указания; указательный жест производится в интересах слушающего, т.е. направлен на привлечение его внимания (Kita 2003: 1)&quot;" LANG_REF="und">указательный жест</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_685194c1-780d-4680-ab1d-4cc4a062acae">
+            <CVE_VALUE
+                DESCRIPTION="Изобразительный ж. - сложный по форме и траектории, иллюстрирующий семантику пропозиции (напр. форму предмета)" LANG_REF="und">изобразительный жест</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="Connection_with_Structure">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_67f1aeb0-dc7e-451d-bbb2-942a4c167a9f">
+            <CVE_VALUE DESCRIPTION="жест связан со структурой рассказа" LANG_REF="und">да</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_25f70ee1-6211-4085-88da-f2c1ac37fd20">
+            <CVE_VALUE
+                DESCRIPTION="жест не связан со структурой рассказа" LANG_REF="und">нет</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="HeadGestures">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_0fa5c80d-2448-417d-b4e6-7cd6b8fef7e8">
+            <CVE_VALUE LANG_REF="und">кивки</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_1fcdced8-804b-4a84-b945-9eefe299ade7">
+            <CVE_VALUE LANG_REF="und">отрицательные покачивания</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_e9b233f6-1e00-4651-ac0e-e09b54aa0bb5">
+            <CVE_VALUE LANG_REF="und">голова развернута к адресату</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="Synchronization_with_Addressee">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_670fa1c5-0307-4616-856b-446055fbdeff">
+            <CVE_VALUE LANG_REF="und">наклон головы к адресату</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_1783ee2b-7ad8-4751-8b1f-ec3140c940d1">
+            <CVE_VALUE LANG_REF="und">наклон корпуса к адресату</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_bbca4e56-0cb5-4899-af9f-16654d1703f1">
+            <CVE_VALUE LANG_REF="und">движения рук к адресату</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_766f1ee7-85de-45aa-b739-8e2a8af0be01">
+            <CVE_VALUE LANG_REF="und">отстранение головы от адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_5ceaea60-519f-45e9-8002-61b157f7af84">
+            <CVE_VALUE LANG_REF="und">отстранение корпуа от адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b5ebe584-3ec4-4959-9de5-f90e8ce6c2a2">
+            <CVE_VALUE LANG_REF="und">отстранение рук от адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="Adapters">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_e824b454-1acc-4f5f-9e25-8dbe9ee2a524">
+            <CVE_VALUE LANG_REF="und">рука/-и к голове</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_8f882975-ae14-4c7b-80fe-b0c8cb62d96d">
+            <CVE_VALUE LANG_REF="und">самоадаптеры</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_4145a328-e5c4-474e-841a-1f6b49d7cb28">
+            <CVE_VALUE LANG_REF="und">манипуляторы</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="HandGestures_SpeechAligment">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_18101c64-03d4-45e9-a7a3-901b6eace771">
+            <CVE_VALUE LANG_REF="und">жест для поиска слова</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_a1794a8c-3109-4909-8006-30eca13b27dc">
+            <CVE_VALUE
+                DESCRIPTION="приблизительность, когнитивный процесс" LANG_REF="und">вращение кисти / вращение кисти у головы</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_fe5bc9af-1b5a-4c8a-be71-4e00275dfb14">
+            <CVE_VALUE LANG_REF="und">жетсы на паузах и фальстартах</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="StoryStructure_Gestures">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_9571ea98-c83a-432a-aba8-4c4cc4893233">
+            <CVE_VALUE DESCRIPTION="назад или влево" LANG_REF="und">прошлое</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_25abb148-55fd-48e8-8f17-7bf1ce4153b7">
+            <CVE_VALUE DESCRIPTION="вниз, под ноги" LANG_REF="und">настоящее</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_66022070-863b-4742-9b82-6bf179e45381">
+            <CVE_VALUE DESCRIPTION="вперед или вправо" LANG_REF="und">будущее</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="OtherKinesicChannels">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_a24eb2a6-b570-4ca1-872e-6c392b2a5817">
+            <CVE_VALUE LANG_REF="und">движения ног</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_3b58a6eb-6a27-4da0-9ce4-2d6302c8203c">
+            <CVE_VALUE LANG_REF="und">движения корпуса</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_8a0afa5d-6cef-4811-bc21-73cce0ceb585">
+            <CVE_VALUE LANG_REF="und">движения плеч</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b6f1f54c-fff1-4dad-a7ad-14d7b1e0013b">
+            <CVE_VALUE LANG_REF="und">движения в области рта</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_6007b01f-b28e-4ed0-a614-b8d56d7781b0">
+            <CVE_VALUE LANG_REF="und">движения в области носа</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="EyeGaze">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_708df251-513d-4b64-9945-7eacbb1ae805">
+            <CVE_VALUE LANG_REF="und">расслабленный, спокойный взгляд на адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_554f54f6-61b2-4db7-97f9-1195a5293b9e">
+            <CVE_VALUE LANG_REF="und">расслабленный, спокойный взгляд в сторону от адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_054c1406-945a-4345-973e-a1308a3d91c8">
+            <CVE_VALUE LANG_REF="und">намеренное избегание взгляда на адресата</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_882edc1b-923d-437e-a1bb-c828e8f94940">
+            <CVE_VALUE LANG_REF="und">намеренно упорный взгляд на адресата (staring)</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="Posture">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_c4a7d720-3259-4dd7-8971-68a19b5b9103">
+            <CVE_VALUE LANG_REF="und">смена позы</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+    <CONTROLLED_VOCABULARY CV_ID="Facial_Gesture">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_e8f7bb2f-58bd-42f3-9f0e-4f31b58c3823">
+            <CVE_VALUE LANG_REF="und">gsa</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_63a7322f-ba1e-4c87-9345-abc500357857">
+            <CVE_VALUE LANG_REF="und">gmn</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_6005d269-9d8b-4b8d-a9f0-2d84975c19e1">
+            <CVE_VALUE LANG_REF="und">gil</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_5298a91b-0706-4859-889c-edc92473876c">
+            <CVE_VALUE LANG_REF="und">gsh</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_e9e235af-1a1f-48a1-85b4-bd9d1fcfc96b">
+            <CVE_VALUE LANG_REF="und">mmo</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+</ANNOTATION_DOCUMENT>
